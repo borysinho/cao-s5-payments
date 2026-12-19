@@ -2,7 +2,7 @@
 
 Pagos simulados e idempotentes. Solo recibe llamadas internas de orders.
 
-Proyecto independiente con TypeScript, Node.js **24.20.0** y Express. No necesita archivos, paquetes privados ni clones de otros repositorios para instalarse o verificarse.
+Proyecto independiente con TypeScript, Node.js **24.24.0** y Express. No necesita archivos, paquetes privados ni clones de otros repositorios para instalarse o verificarse.
 
 ## Requisitos
 
